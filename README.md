@@ -155,10 +155,3 @@ Five peer-reviewed publications across NLP, federated learning with
 differential privacy, and computer vision, including two Springer LNNS
 chapters and a first-author paper on transformer-based Hindi text
 summarization.
-
----
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=tanaydave&show_icons=true&hide_border=true&theme=github_dark" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanaydave&layout=compact&hide_border=true&theme=github_dark" />
-</p>
